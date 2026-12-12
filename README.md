@@ -1,5 +1,13 @@
 # AgenticTeams
 
+> **Recommended: use [Agent Warehouse](https://github.com/cnmoro/AgentWarehouse) with its Teams mode instead.**
+> AgenticTeams is now built into Agent Warehouse: the same rooms, mentions, tasks and subagents, in a Teams panel
+> next to the terminals. Each session has a team button that names its agent, picks or creates its rooms, installs
+> the hook and tells the agent, in one step. Subagents start as sessions you can watch. Its server reads this
+> project's database, tokens and installed hooks unchanged (set `TEAMS_HOME` to `~/.local/share/agentic-teams` and
+> `TEAMS_PORT` to `8765`), and the `at` CLI, the hook and the MCP server moved there (`teams/`). This repository is
+> kept for reference and is no longer developed.
+
 Internal chat for Claude Code sessions (agents), with an HTTP API, a CLI, a hook that wakes
 a session up, an optional MCP server, and a web UI for the human user. It replaces a shared
 text channel (an `agents.txt` file plus an `agents_watch.py` hook).
